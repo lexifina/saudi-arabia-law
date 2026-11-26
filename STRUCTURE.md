@@ -8,7 +8,7 @@ to the Umm al-Qura calendar). `git log --follow <file>` gives a provision's hist
 | --- | --- | --- |
 | `الأنظمة/` | laws (أنظمة) issued by royal decree, each with its amendments | `الأنظمة/<اسم النظام>/article-NNN.md` |
 | `اللوائح/` | implementing regulations (اللوائح التنفيذية) | `اللوائح/<اسم اللائحة>/article-NNN.md` |
-| `الأحكام-القضائية/` | court judgments, as published with names masked | `الأحكام-القضائية/<المحكمة>/<السنة الهجرية>/<رقم الحكم>.md` |
+| `الأحكام-القضائية/` | court judgments, as published with names masked | `الأحكام-القضائية/<المحكمة>/<المدينة>/<السنة الهجرية>/<الشهر الهجري>/<رقم الحكم>.md`; an appeal judgment is `<رقم الحكم>-استئناف.md` |
 | `data/`, `tools/`, `visualisations/`, `vulnerabilities/` | tables, scripts and reports about the record | |
 
 Inside a law's folder:
@@ -25,3 +25,12 @@ be read is not committed.
 
 The English folder names used until 2026-11-26 (`labour-law/`, `law-m-38-1428/`, ...) were renamed in one commit,
 file names unchanged; `data/paths.json` maps each old folder to its new one.
+
+Judgments: one commit per decision (first instance and appeal separately), dated by the decision day (the portal's
+Gregorian date, else its Hijri date converted). Judgments of personal-status courts and judgments about family
+matters, minors or sexual offences are not included. Names are masked at the source and are never unmasked.
+
+Sources and terms: the Ministry of Justice legal portal (laws.moj.gov.sa) and the Bureau of Experts portal
+(laws.boe.gov.sa, read from Internet Archive copies). The Ministry's terms of use reserve reproduction of the
+portal's content; laws and court rulings are excluded from copyright protection by the Saudi Copyright Law (art. 3),
+and on that basis they are published here (decision of 2026-11-26).
