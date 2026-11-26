@@ -1,0 +1,27 @@
+# Structure of saudi-arabia-law
+
+Folder names are in Arabic, the language the law is written and searched in. Each provision is one file;
+each change to a text is one commit, dated 12:00 Riyadh time on the day the change took effect (Hijri dates converted
+to the Umm al-Qura calendar). `git log --follow <file>` gives a provision's history.
+
+| Folder | What it holds | Path pattern |
+| --- | --- | --- |
+| `الأنظمة/` | laws (أنظمة) issued by royal decree, each with its amendments | `الأنظمة/<اسم النظام>/article-NNN.md` |
+| `اللوائح/` | implementing regulations (اللوائح التنفيذية) | `اللوائح/<اسم اللائحة>/article-NNN.md` |
+| `الأحكام-القضائية/` | court judgments, as published with names masked | `الأحكام-القضائية/<المحكمة>/<السنة الهجرية>/<رقم الحكم>.md` |
+| `data/`, `tools/`, `visualisations/`, `vulnerabilities/` | tables, scripts and reports about the record | |
+
+Inside a law's folder:
+
+- `article-001.md`, `article-002.md`, ... one file per article; an inserted article is `article-NNN-bis.md`;
+- `preamble.md` the title, decree and preamble; `structure.md` the parts and chapters with their first article.
+
+A law's folder name is its Arabic title, words joined by hyphens (`الأنظمة/نظام-العمل/`). When two folders share a title,
+the second gets its decree number (`نظام-السجل-التجاري-م-83`).
+
+Every law commit carries the trailers `Kind:` (`law` for a first text, `amendment`, `correction`), `In-force:`
+(Gregorian day) and `In-force-basis:` (the clause or record that gives that day). A text whose in-force day cannot
+be read is not committed.
+
+The English folder names used until 2026-11-26 (`labour-law/`, `law-m-38-1428/`, ...) were renamed in one commit,
+file names unchanged; `data/paths.json` maps each old folder to its new one.
