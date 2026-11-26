@@ -9,6 +9,7 @@ to the Umm al-Qura calendar). `git log --follow <file>` gives a provision's hist
 | `الأنظمة/` | laws (أنظمة) issued by royal decree, each with its amendments | `الأنظمة/<اسم النظام>/article-NNN.md` |
 | `اللوائح/` | implementing regulations (اللوائح التنفيذية) | `اللوائح/<اسم اللائحة>/article-NNN.md` |
 | `الأحكام-القضائية/` | court judgments, as published with names masked | `الأحكام-القضائية/<المحكمة>/<المدينة>/<السنة الهجرية>/<الشهر الهجري>/<رقم الحكم>.md`; an appeal judgment is `<رقم الحكم>-استئناف.md` |
+| `تعليمات-البنك-المركزي/` | rules, instructions and circulars of the Saudi Central Bank (SAMA) in force, as its rulebook (rulebook.sama.gov.sa) publishes them in Arabic | `تعليمات-البنك-المركزي/<العنوان>.md` |
 | `data/`, `tools/`, `visualisations/`, `vulnerabilities/` | tables, scripts and reports about the record | |
 
 Inside a law's folder:
