@@ -12,5 +12,18 @@ the Bureau of Experts.
 
 Attribution for the legal texts: "Texts: Bureau of Experts at the Council of Ministers, https://laws.boe.gov.sa/".
 
+Court judgments (الأحكام-القضائية/) are official texts of Saudi courts as published by the Ministry of
+Justice legal portal (https://laws.moj.gov.sa/), names masked by the Ministry. From December 2026
+they are read from a public copy of the portal's API responses, the Hugging Face dataset
+Faisal73/saudi-legal-text-snapshots (https://huggingface.co/datasets/Faisal73/saudi-legal-text-snapshots,
+captured October 2026; its own terms: 'license: other', the official text is not relicensed by the
+dataset maker). Court rulings are excluded from copyright protection by the Saudi Copyright Law
+(art. 3), and the Ministry's open-data policy
+(https://www.moj.gov.sa/ar/OpenData/Pages/OpenDataPolicy.aspx) covers judgments and precedents,
+with attribution and without alteration of the wording. Attribution: "Judgments: Ministry of Justice,
+Kingdom of Saudi Arabia, https://laws.moj.gov.sa/". The wording is unchanged; only spacing is
+normalised. Judgments concerning personal status, family matters, minors, sexual offences, health or
+asylum are not published. The Ministry does not endorse this repository.
+
 The history (commits and commit messages), the tables and the tools are dedicated to the public domain under
 CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/legalcode

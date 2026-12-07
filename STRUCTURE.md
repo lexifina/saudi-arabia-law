@@ -35,3 +35,5 @@ Sources and terms: the Ministry of Justice legal portal (laws.moj.gov.sa) and th
 (laws.boe.gov.sa, read from Internet Archive copies). The Ministry's terms of use reserve reproduction of the
 portal's content; laws and court rulings are excluded from copyright protection by the Saudi Copyright Law (art. 3),
 and on that basis they are published here (decision of 2026-11-26).
+
+Judgments added from December 2026 come from the same Ministry of Justice portal, read from a public copy of its API responses (Hugging Face dataset Faisal73/saudi-legal-text-snapshots, captured October 2026), because the portal rejects automated requests from here. Each such commit carries `Source-copy:` and `Source-copy-status:` trailers; a publication that holds a first-instance judgment and its appeal gives two files and two commits.
