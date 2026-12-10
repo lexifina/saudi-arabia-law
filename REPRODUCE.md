@@ -63,8 +63,8 @@ Each law is the Arabic page of the Bureau of Experts portal, as archived by the 
 
 ## Decisions by hand, and AI
 
-No model wrote legal text or ran at build time. The code was written by Claude Code with Claude Opus 5.5
-(`claude-opus-5-5`), which also chose the laws (the most-used codes first: constitution, civil, procedure, companies,
+No model wrote legal text or ran at build time. The code was written by an AI model
+, which also chose the laws (the most-used codes first: constitution, civil, procedure, companies,
 labour) and wrote the English names in the table. Decisions by hand:
 - reading the portal through Internet Archive captures;
 - the decree day as the in-force day where the notes give none (labelled "not before" in `In-force-basis:`);
